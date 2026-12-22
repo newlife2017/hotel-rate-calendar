@@ -1,0 +1,12 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "酒店房价房量日历",
+        "navigationBarBackgroundColor": "#133771",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ]
+}
