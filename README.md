@@ -2,6 +2,8 @@
 
 手边酒店的单店日历示例。假设民宿想把本周五和周六各涨 30 元，周日照旧。点一下就能看到两晚的新旧价格，还能核对每晚到底能订几间。
 
+[在线试调两晚房价](https://www.shoubianjiudian.com/tool/hotel-rate-calendar/)
+
 <img src="preview.png" width="360" alt="大床房周五 298 调到 328 元，周六 358 调到 388 元，实际可订一间">
 
 ## 先跑起来
